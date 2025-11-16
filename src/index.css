@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0F0F0F;
+  --deep: #111827;
+  --accent: #3B82F6;
+  --cyan: #38BDF8;
+  --light: #F9FAFB;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  font-family: theme('fontFamily.sans');
+  background-color: var(--bg);
+  color: #F9FAFB;
+  background-image: radial-gradient(800px 400px at 50% -10%, rgba(56,189,248,0.12), rgba(0,0,0,0));
+}
+
+/***** Glass utility *****/
+.glass { @apply bg-glass-gradient backdrop-blur-md shadow-glass; }
+
+/***** Fancy scrollbars *****/
+* { scrollbar-width: thin; scrollbar-color: #3B82F6 #0F0F0F; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #3B82F6, #38BDF8); border-radius: 8px; }
+*::-webkit-scrollbar-track { background: #0F0F0F; }
+
+/***** Page transition helpers *****/
+.page { @apply min-h-[80vh]; }
+
+/***** Typography tweaks *****/
+.h1 { @apply font-display text-4xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight; }
+.h2 { @apply font-display text-3xl md:text-5xl leading-tight; }
+.h3 { @apply font-display text-2xl md:text-3xl leading-snug; }
+.p-lg { @apply text-base md:text-lg text-slate-300; }
+
+/***** Buttons *****/
+.btn-primary { @apply inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold text-white bg-gradient-to-r from-accent to-cyanAccent hover:opacity-95 transition; }
+.btn-secondary { @apply inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold text-slate-900 bg-white hover:bg-slate-200 transition; }

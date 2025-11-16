@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'Fintech Super App',
+    image: 'https://images.unsplash.com/photo-1551281044-8af0b6f47117?q=80&w=1600&auto=format&fit=crop',
+    stack: ['React', 'Node', 'AWS'],
+    country: 'USA',
+    result: 'Scaled to 2M MAU with 99.95% uptime',
+    link: '#',
+  },
+  {
+    id: 2,
+    title: 'Healthcare Analytics Platform',
+    image: 'https://images.unsplash.com/photo-1554224155-3a589877462f?q=80&w=1600&auto=format&fit=crop',
+    stack: ['Next.js', 'Python', 'GCP'],
+    country: 'Germany',
+    result: 'Reduced analysis time by 70% using ML',
+    link: '#',
+  },
+  {
+    id: 3,
+    title: 'E-commerce for Global Brand',
+    image: 'https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1600&auto=format&fit=crop',
+    stack: ['React', 'Headless CMS', 'Vercel'],
+    country: 'UK',
+    result: '+38% conversion after redesign',
+    link: '#',
+  },
+  {
+    id: 4,
+    title: 'Logistics Ops Dashboard',
+    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop',
+    stack: ['Vue', 'Go', 'Azure'],
+    country: 'UAE',
+    result: 'Optimized routes saving 18% cost',
+    link: '#',
+  },
+]
